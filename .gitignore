@@ -12,3 +12,10 @@ yarn.lock
 
 # Local agent notes (never published)
 .claude/
+
+# segredos: .env nunca entra no git (2026-11-19)
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
